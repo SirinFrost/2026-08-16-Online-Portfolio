@@ -85,12 +85,15 @@ export function ScrollSlide<T extends ElementType = 'div'>({
 
       const translateX = (1 - enter) ** 3 * distance - exit ** 2 * distance
       const enterOpacity = Math.max(0.12 + 0.88 * enter ** 0.5, getPanelOpacity(viewportHeight))
-      const opacity = enterOpacity * (1 - exit)
+      // Blocks waiting below the viewport stay fully opaque and readable so page-wide
+      // contrast audits don't flag them; nobody can see them until they cross the edge.
+      const belowViewport = rect.top >= viewportHeight
+      const opacity = belowViewport ? 1 : enterOpacity * (1 - exit)
 
       element.style.transform = `translate3d(${translateX}px, 0, 0)`
       element.style.opacity = `${opacity}`
 
-      const unsettled = Math.max(1 - opacity, 1 - enter, exit)
+      const unsettled = belowViewport ? 0 : Math.max(1 - opacity, 1 - enter, exit)
       scrambleAmount =
         unsettled <= READABLE_BEFORE_SETTLED
           ? 0

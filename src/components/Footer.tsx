@@ -8,7 +8,6 @@ export function Footer() {
     <>
       <ScrollPanel as="section" id="thanks" className="section closing" drift={false}>
         <ScrollSlide className="container">
-          <p className="section-label">Closing</p>
           <h2 className="section-title closing-title">Thanks for reading through my portfolio</h2>
           <p className="section-intro closing-copy">
             I appreciate you taking the time to learn more about my experience and background. If

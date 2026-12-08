@@ -1,0 +1,27 @@
+# Andrew Zhang
+
+> Personal portfolio of Andrew Zhang, a third-year Cybersecurity student at Queen's University who teaches programming and robotics and builds games, tools, and full-stack apps.
+
+The site is a single page with sections for experience, projects, skills and interests, and an about section.
+
+## Experience
+
+- Code Ninjas, Coding Instructor (July 2026 – Present): teaches Scratch, Lua, circuitry with Bitmaker Labs, and 3D design in Tinkercad and Roblox Studio.
+- Envision Robotics, Floor Manager (June 2025 – July 2025): supervised 30+ students and led a team of counselors.
+- Envision Robotics, Co-op Placement (March 2024 – June 2024): supervised robotics programs, designed lessons, and built robotics models.
+- RoboEdu, Programming Instructor (July 2023 – February 2024): taught Python to small and large groups.
+
+## Projects
+
+- [Clip-Worthy Finder](https://github.com/SirinFrost/2026-06-12-Clip-Worthy-Finder): turns a Twitch VOD into ranked, automatically cut clips using faster-whisper and a local LLM.
+- [The Goat](https://github.com/SirinFrost/2026-05-7-The-Goat): 2D ship shooter on a custom component-based engine written in pygame-ce.
+- [Simple Authentication System](https://github.com/SirinFrost/2026-04-27-Simple-Authentication-System): full-stack login with email/password and Google, Facebook, and Microsoft sign-in.
+- [YouTube to MP3 / MP4](https://github.com/SirinFrost/2026-04-24-Youtube-To-Mp4-Mp3): web app that converts a YouTube link into a downloadable MP3 or MP4.
+- [Reel Summarization](https://github.com/SirinFrost/2026-04-22-Reel-Summarization): turns short videos into a transcript and summary with speech-to-text and a local LLM.
+- Keyboard Restriction App: always-on-top overlay for game challenges that globally blocks selected keys.
+- Reel Extraction Pipeline: scrapes Instagram Reels and classifies their hooks with two LLM passes.
+
+## Links
+
+- [GitHub](https://github.com/SirinFrost)
+- [LinkedIn](https://www.linkedin.com/in/andrew-zhang-07657427b/)
